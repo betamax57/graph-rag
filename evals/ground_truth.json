@@ -1,0 +1,358 @@
+{
+  "entity_yuno": {
+    "question": "What is Yuno?",
+    "relevant_chunk_ids": [
+      "113410049_113410049_chunk16_cd6fb3b3",
+      "1803845635_1803845635_chunk3_e84351d9",
+      "CORECM-15164_chunk3_ed33a007",
+      "1782284292_1782284292_chunk1_afa3ba16",
+      "1496219659_1496219659_chunk3_d04a1bae",
+      "2152857618_2152857618_chunk18_92da1048",
+      "235929611_235929611_chunk1_e908c096",
+      "CORECM-14532_chunk1_9f4f4c40",
+      "CORECM-14533_chunk1_9f4f4c40",
+      "207323137_207323137_chunk8_14bef099",
+      "1834549344_1834549344_chunk17_a7106885"
+    ],
+    "total_candidates_evaluated": 50,
+    "num_relevant_found": 11,
+    "generated_at": "2026-02-01T03:45:37.035236Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  },
+  "entity_payment": {
+    "question": "What is a payment?",
+    "relevant_chunk_ids": [
+      "1496219659_1496219659_chunk12_698de924",
+      "207323137_207323137_chunk49_0f043353",
+      "32079873_32079873_chunk16_87493abd",
+      "207323137_207323137_chunk8_14bef099",
+      "32079873_32079873_chunk20_e959bc8e",
+      "32079873_32079873_chunk8_6f95a82e"
+    ],
+    "total_candidates_evaluated": 50,
+    "num_relevant_found": 6,
+    "generated_at": "2026-02-01T03:46:19.277330Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  },
+  "entity_transaction": {
+    "question": "What is a transaction?",
+    "relevant_chunk_ids": [
+      "32079873_32079873_chunk13_33040581",
+      "207323137_207323137_chunk49_0f043353",
+      "2152857618_2152857618_chunk26_41e3f5e2",
+      "113410049_113410049_chunk18_01b43e27",
+      "1496219659_1496219659_chunk15_305f1e5d",
+      "32079873_32079873_chunk20_e959bc8e",
+      "1496219659_1496219659_chunk18_f8090173"
+    ],
+    "total_candidates_evaluated": 50,
+    "num_relevant_found": 7,
+    "generated_at": "2026-02-01T03:47:02.248758Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  },
+  "entity_merchant": {
+    "question": "What is a merchant?",
+    "relevant_chunk_ids": [
+      "2165932035_2165932035_chunk14_246252ba",
+      "2165932035_2165932035_chunk8_16209180",
+      "2165932035_2165932035_chunk21_b131b1f4"
+    ],
+    "total_candidates_evaluated": 50,
+    "num_relevant_found": 3,
+    "generated_at": "2026-02-01T03:47:44.825970Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  },
+  "entity_api": {
+    "question": "How does the API work?",
+    "relevant_chunk_ids": [
+      "1782284292_1782284292_chunk2_9ccb810f",
+      "1834549344_1834549344_chunk19_afc66990",
+      "207323137_207323137_chunk49_0f043353",
+      "32079873_32079873_chunk25_c52f34cb",
+      "207323137_207323137_chunk7_e47bf33c",
+      "1834549344_1834549344_chunk18_90feb47a",
+      "207323137_207323137_chunk10_19d8d6c9",
+      "2165932035_2165932035_chunk21_b131b1f4",
+      "1834549344_1834549344_chunk17_a7106885",
+      "CORECM-14532_chunk3_800cc308",
+      "1834549344_1834549344_chunk2_08e4e9b2",
+      "2138767366_2138767366_chunk1_53bb6e58",
+      "1834549344_1834549344_chunk22_d9d9b272"
+    ],
+    "total_candidates_evaluated": 50,
+    "num_relevant_found": 13,
+    "generated_at": "2026-02-01T03:48:26.841085Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  },
+  "entity_sdk": {
+    "question": "How to use the SDK?",
+    "relevant_chunk_ids": [
+      "CORECM-13632_chunk1_3cee03c2",
+      "2152857618_2152857618_chunk16_fa1bc643",
+      "1834549344_1834549344_chunk18_90feb47a",
+      "2152857618_2152857618_chunk15_57f6c649",
+      "1834549344_1834549344_chunk17_a7106885",
+      "2152857618_2152857618_chunk4_ed898870"
+    ],
+    "total_candidates_evaluated": 50,
+    "num_relevant_found": 6,
+    "generated_at": "2026-02-01T03:49:09.155791Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  },
+  "entity_webhook": {
+    "question": "How do webhooks work?",
+    "relevant_chunk_ids": [
+      "1803845635_1803845635_chunk15_29af05f3",
+      "32079873_32079873_chunk4_cdbc63f5"
+    ],
+    "total_candidates_evaluated": 50,
+    "num_relevant_found": 2,
+    "generated_at": "2026-02-01T03:49:54.666315Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  },
+  "entity_3ds": {
+    "question": "What is 3DS authentication?",
+    "relevant_chunk_ids": [],
+    "total_candidates_evaluated": 0,
+    "num_relevant_found": 0,
+    "generated_at": "2026-02-01T03:49:56.460341Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  },
+  "entity_stripe": {
+    "question": "How does Stripe integration work?",
+    "relevant_chunk_ids": [
+      "1411711016_1411711016_chunk2_20295a06",
+      "CORECM-14532_chunk3_800cc308",
+      "CORECM-14533_chunk3_9f39cec2",
+      "CORECM-14532_chunk2_1e3e00d1",
+      "CORECM-14533_chunk2_07c9fe7b",
+      "1411711016_1411711016_chunk4_432d8c59",
+      "1803845635_1803845635_chunk15_29af05f3",
+      "2152857618_2152857618_chunk8_a51bae05",
+      "1834549344_1834549344_chunk22_d9d9b272",
+      "1496219659_1496219659_chunk12_698de924"
+    ],
+    "total_candidates_evaluated": 50,
+    "num_relevant_found": 10,
+    "generated_at": "2026-02-01T03:50:40.268266Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  },
+  "entity_mercado_pago": {
+    "question": "How does Mercado Pago work?",
+    "relevant_chunk_ids": [
+      "207323137_207323137_chunk10_19d8d6c9",
+      "32079873_32079873_chunk25_c52f34cb",
+      "207323137_207323137_chunk49_0f043353",
+      "207323137_207323137_chunk8_14bef099",
+      "32079873_32079873_chunk2_c253b873",
+      "32079873_32079873_chunk16_87493abd",
+      "32079873_32079873_chunk1_72969620",
+      "207323137_207323137_chunk0_9d215ab9",
+      "32079873_32079873_chunk8_6f95a82e",
+      "1496219659_1496219659_chunk18_f8090173",
+      "32079873_32079873_chunk11_5a4e3925"
+    ],
+    "total_candidates_evaluated": 50,
+    "num_relevant_found": 11,
+    "generated_at": "2026-02-01T03:51:21.742635Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  },
+  "relationship_yuno_merchant": {
+    "question": "How does Yuno relate to merchants?",
+    "relevant_chunk_ids": [
+      "PFU-247_chunk16_0ca12be0",
+      "113410049_113410049_chunk16_cd6fb3b3",
+      "1803845635_1803845635_chunk3_e84351d9",
+      "1496219659_1496219659_chunk19_a59ecd8c",
+      "1782284292_1782284292_chunk1_afa3ba16",
+      "1496219659_1496219659_chunk3_d04a1bae",
+      "CORECM-14532_chunk1_9f4f4c40",
+      "CORECM-14533_chunk1_9f4f4c40",
+      "207323137_207323137_chunk8_14bef099",
+      "32079873_32079873_chunk25_c52f34cb"
+    ],
+    "total_candidates_evaluated": 50,
+    "num_relevant_found": 10,
+    "generated_at": "2026-02-01T03:52:04.647319Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  },
+  "relationship_payment_method": {
+    "question": "What are payment methods?",
+    "relevant_chunk_ids": [
+      "207323137_207323137_chunk5_c7ab396c",
+      "207323137_207323137_chunk10_19d8d6c9",
+      "207323137_207323137_chunk7_e47bf33c",
+      "1496219659_1496219659_chunk3_d04a1bae",
+      "207323137_207323137_chunk37_da78a2e4",
+      "32079873_32079873_chunk17_ef2685a4",
+      "2138767366_2138767366_chunk1_53bb6e58",
+      "1782284292_1782284292_chunk1_afa3ba16",
+      "32079873_32079873_chunk8_6f95a82e",
+      "207323137_207323137_chunk8_14bef099",
+      "1496219659_1496219659_chunk12_698de924"
+    ],
+    "total_candidates_evaluated": 50,
+    "num_relevant_found": 11,
+    "generated_at": "2026-02-01T03:52:48.225637Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  },
+  "concept_authentication": {
+    "question": "How does authentication work?",
+    "relevant_chunk_ids": [
+      "1834549344_1834549344_chunk19_afc66990",
+      "1834549344_1834549344_chunk5_0e2e8b9a",
+      "1713930256_1713930256_chunk26_b94a4633",
+      "1713930256_1713930256_chunk20_53a435d0",
+      "1834549344_1834549344_chunk6_b56d76f4",
+      "1834549344_1834549344_chunk7_728e3052",
+      "1834549344_1834549344_chunk15_9a0b5911",
+      "1834549344_1834549344_chunk13_1b7f2358"
+    ],
+    "total_candidates_evaluated": 50,
+    "num_relevant_found": 8,
+    "generated_at": "2026-02-01T03:53:30.356411Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  },
+  "concept_microservice": {
+    "question": "What are microservices?",
+    "relevant_chunk_ids": [
+      "95649818_95649818_chunk0_d06b1cd2",
+      "AP-541_chunk4_a6feeb2b",
+      "1427308560_1427308560_chunk0_c86009e3",
+      "AP-541_chunk2_1a0ce718",
+      "2152857618_2152857618_chunk12_1aa6c619"
+    ],
+    "total_candidates_evaluated": 50,
+    "num_relevant_found": 5,
+    "generated_at": "2026-02-01T03:54:12.854181Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  },
+  "concept_dashboard": {
+    "question": "What is the dashboard?",
+    "relevant_chunk_ids": [
+      "66027521_66027521_chunk13_4eccef92",
+      "1457586188_1457586188_chunk9_3ab50ddd",
+      "1496219659_1496219659_chunk3_d04a1bae",
+      "PFU-233_chunk5_68fb99da",
+      "32079873_32079873_chunk2_c253b873",
+      "1834549344_1834549344_chunk3_9c262523",
+      "AP-828_chunk8_cafa1bcb",
+      "1457586188_1457586188_chunk4_7944e9b6",
+      "PFU-135_chunk3_b894d1b3",
+      "2091221008_2091221008_chunk9_9ec151ce",
+      "2091221008_2091221008_chunk7_7936c993",
+      "66027521_66027521_chunk7_82d28677",
+      "1834549344_1834549344_chunk17_a7106885",
+      "2091221008_2091221008_chunk5_690cab7e"
+    ],
+    "total_candidates_evaluated": 50,
+    "num_relevant_found": 14,
+    "generated_at": "2026-02-01T03:54:57.808783Z",
+    "generation_params": {
+      "candidate_pool_size": 50,
+      "judge_model": "claude-3-5-haiku-20241022",
+      "retrieval_config": {
+        "top_k": 50,
+        "max_graph_hops": 2
+      }
+    }
+  }
+}
